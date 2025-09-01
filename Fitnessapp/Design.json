@@ -1,0 +1,231 @@
+{
+    "design_system": {
+      "name": "Modern Fitness Mobile UI",
+      "version": "1.0",
+      "platform": "mobile_app",
+      "style_category": "modern_glassmorphism_fitness"
+    },
+    "visual_identity": {
+      "design_philosophy": "Clean, energetic, and motivational with emphasis on user progress and achievement",
+      "aesthetic_keywords": ["modern", "vibrant", "energetic", "clean", "rounded", "card-based", "gradient-heavy"]
+    },
+    "color_system": {
+      "primary_palette": {
+        "background": {
+          "primary": "#000000",
+          "secondary": "#1a1a1a",
+          "tertiary": "#2a2a2a"
+        },
+        "accent_colors": {
+          "bright_yellow": "#FFE135",
+          "lime_green": "#B8E635",
+          "electric_purple": "#A855F7",
+          "sky_blue": "#3B82F6",
+          "coral_pink": "#F472B6"
+        },
+        "text_colors": {
+          "primary": "#FFFFFF",
+          "secondary": "#A3A3A3",
+          "accent": "#FFE135"
+        }
+      },
+      "gradient_usage": {
+        "card_backgrounds": "Linear gradients using accent colors",
+        "progress_indicators": "Circular gradients for completion states",
+        "button_highlights": "Subtle gradients for interactive elements"
+      }
+    },
+    "typography": {
+      "font_hierarchy": {
+        "primary_headings": {
+          "weight": "bold",
+          "size_scale": "large",
+          "color": "white",
+          "characteristics": "Clean sans-serif, high contrast"
+        },
+        "secondary_text": {
+          "weight": "medium",
+          "size_scale": "medium",
+          "color": "white",
+          "characteristics": "Readable, slightly condensed"
+        },
+        "body_text": {
+          "weight": "regular",
+          "size_scale": "small",
+          "color": "gray",
+          "characteristics": "Subtle, supporting information"
+        },
+        "numbers_stats": {
+          "weight": "bold",
+          "size_scale": "extra_large",
+          "color": "white",
+          "characteristics": "Prominent display for metrics"
+        }
+      },
+      "text_treatment": {
+        "contrast": "High contrast white text on dark backgrounds",
+        "readability": "Excellent legibility with sufficient spacing"
+      }
+    },
+    "layout_structure": {
+      "screen_composition": {
+        "header_area": {
+          "height_ratio": "10-15%",
+          "content": "Title, user info, navigation elements",
+          "alignment": "Left-aligned titles with right-aligned actions"
+        },
+        "main_content": {
+          "height_ratio": "70-80%",
+          "layout_type": "Card-based grid system",
+          "spacing": "Consistent gaps between elements"
+        },
+        "bottom_navigation": {
+          "height_ratio": "8-12%",
+          "style": "Floating tab bar with rounded corners",
+          "background": "Semi-transparent with blur effect"
+        }
+      },
+      "grid_system": {
+        "columns": "Variable based on content (1-2 columns typical)",
+        "margins": "Consistent 16-20px margins",
+        "gutters": "12-16px between cards"
+      }
+    },
+    "component_library": {
+      "cards": {
+        "primary_card": {
+          "shape": "Rounded rectangles with 16-20px border radius",
+          "background": "Gradient fills or solid colors",
+          "elevation": "Subtle shadow or no shadow",
+          "content_padding": "16-24px internal padding",
+          "hover_state": "Subtle scale or glow effects"
+        },
+        "progress_cards": {
+          "visual_elements": "Circular progress indicators",
+          "data_display": "Large numerical values with units",
+          "secondary_info": "Smaller descriptive text below main metrics"
+        }
+      },
+      "buttons": {
+        "primary_buttons": {
+          "shape": "Rounded rectangles or pills",
+          "background": "Solid colors or gradients",
+          "text": "Bold, contrasting text",
+          "states": "Clear hover and active states"
+        },
+        "tab_buttons": {
+          "active_state": "Highlighted with accent colors",
+          "inactive_state": "Muted colors with lower opacity",
+          "shape": "Rounded pill shapes"
+        }
+      },
+      "progress_indicators": {
+        "circular_progress": {
+          "style": "Thick stroke circles with gradient fills",
+          "background": "Subtle background ring",
+          "animation": "Smooth progress animation capability"
+        },
+        "linear_progress": {
+          "style": "Rounded progress bars",
+          "background": "Dark background with bright fill"
+        }
+      },
+      "media_elements": {
+        "profile_images": {
+          "shape": "Circular avatars",
+          "size": "Multiple sizes (small, medium, large)",
+          "border": "Optional colored borders"
+        },
+        "workout_thumbnails": {
+          "shape": "Rounded rectangles",
+          "overlay": "Gradient overlays for text readability"
+        }
+      }
+    },
+    "interaction_patterns": {
+      "navigation": {
+        "primary": "Bottom tab navigation with icons",
+        "secondary": "Horizontal scrolling for categories",
+        "gestures": "Swipe and tap interactions"
+      },
+      "feedback": {
+        "visual": "Color changes, scale effects, progress updates",
+        "haptic": "Subtle vibrations for actions",
+        "audio": "Optional sound feedback for achievements"
+      },
+      "data_visualization": {
+        "charts": "Circular and donut charts for progress",
+        "metrics": "Large, prominent number displays",
+        "trends": "Simple line graphs or bar representations"
+      }
+    },
+    "spacing_system": {
+      "base_unit": "8px",
+      "scale": [4, 8, 12, 16, 20, 24, 32, 40, 48],
+      "content_spacing": {
+        "tight": "8px",
+        "normal": "16px", 
+        "loose": "24px",
+        "extra_loose": "32px"
+      },
+      "component_margins": {
+        "cards": "16px",
+        "sections": "24px",
+        "screen_edges": "20px"
+      }
+    },
+    "animation_guidelines": {
+      "transitions": {
+        "duration": "200-300ms for most interactions",
+        "easing": "Smooth ease-out curves",
+        "properties": "Transform, opacity, color changes"
+      },
+      "micro_interactions": {
+        "button_press": "Scale down slightly (0.95)",
+        "card_hover": "Subtle lift or glow effect",
+        "progress_updates": "Smooth counter animations"
+      }
+    },
+    "responsive_behavior": {
+      "screen_adaptation": {
+        "small_screens": "Single column layouts, larger touch targets",
+        "large_screens": "Multi-column grids, more content density",
+        "orientation": "Adapts layout for portrait/landscape"
+      }
+    },
+    "accessibility_considerations": {
+      "contrast": "High contrast ratios maintained",
+      "touch_targets": "Minimum 44px touch targets",
+      "text_size": "Scalable text for readability",
+      "color_usage": "Color not sole indicator of information"
+    },
+    "content_patterns": {
+      "data_hierarchy": {
+        "primary_metrics": "Large, bold numbers prominently displayed",
+        "secondary_info": "Supporting text in smaller, muted styles",
+        "contextual_details": "Smallest text for additional context"
+      },
+      "content_organization": {
+        "grouping": "Related content grouped in cards",
+        "categorization": "Clear sections with distinct visual treatment",
+        "prioritization": "Most important content gets prominent placement"
+      }
+    },
+    "implementation_guidelines": {
+      "css_approach": {
+        "methodology": "Component-based CSS with utility classes",
+        "variables": "CSS custom properties for colors and spacing",
+        "responsive": "Mobile-first responsive design approach"
+      },
+      "framework_compatibility": {
+        "react": "Component-based architecture friendly",
+        "flutter": "Material design principles adaptable",
+        "react_native": "Native mobile patterns supported"
+      }
+    },
+    "brand_consistency": {
+      "tone": "Energetic, motivational, achievement-focused",
+      "personality": "Modern, tech-savvy, health-conscious",
+      "visual_consistency": "Consistent use of colors, typography, and spacing across all screens"
+    }
+  }
